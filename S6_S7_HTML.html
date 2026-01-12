@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tutorial - Parte 2</title>
+    <style>
+        :root {
+            --primary-color: #04AA6D;
+            --bg-color: #f1f1f1;
+            --text-color: #333;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--text-color); margin: 0; display: flex; }
+        
+        .sidebar { width: 250px; background: var(--bg-color); height: 100vh; position: fixed; overflow-y: auto; border-right: 1px solid #ddd; }
+        .sidebar h2 { padding: 20px; font-size: 20px; margin: 0; }
+        .sidebar a { display: block; padding: 10px 20px; text-decoration: none; color: black; font-size: 15px; }
+        .sidebar a:hover { background-color: #ccc; }
+        .active { background-color: var(--primary-color) !important; color: white !important; }
+
+        .main { margin-left: 260px; padding: 40px; max-width: 850px; }
+        section { margin-bottom: 60px; border-bottom: 1px solid #eee; padding-bottom: 40px; }
+        
+        .example-box { background-color: #282c34; color: #abb2bf; padding: 15px; border-radius: 5px; font-family: 'Courier New', Courier, monospace; margin: 15px 0; }
+        .exercise { background-color: #fff4a3; border-left: 6px solid #ffeb3b; padding: 15px; margin: 20px 0; color: #000; }
+        
+        table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+        table, th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        
+        .box-demo { border: 2px solid red; padding: 10px; margin-bottom: 5px; }
+        .inline-demo { border: 2px solid blue; padding: 2px; }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>HTML Tutorial</h2>
+    <a href="#css" class="active">HTML CSS</a>
+    <a href="#links">HTML Links</a>
+    <a href="#imagens">Imagens HTML</a>
+    <a href="#favicon">HTML Favicon</a>
+    <a href="#titulo">Título da Página HTML</a>
+    <a href="#tabelas">Tabelas HTML</a>
+    <a href="#listas">Listas HTML</a>
+    <a href="#bloco-inline">Bloco HTML & Inline</a>
+    <a href="#div">HTML Div</a>
+</div>
+
+<div class="main">
+    <section id="css">
+        <h2>HTML CSS</h2>
+        <p>CSS serve para dar estilo ao HTML. Pode ser aplicado de três formas:</p>
+        <ul>
+            <li><strong>Inline:</strong> Usando o atributo <code>style</code>.</li>
+            <li><strong>Interno:</strong> Usando a tag <code>&lt;style&gt;</code> no <code>&lt;head&gt;</code>.</li>
+            <li><strong>Externo:</strong> Usando um ficheiro <code>.css</code> e a tag <code>&lt;link&gt;</code>.</li>
+        </ul>
+        <div class="example-box">
+            &lt;style&gt;<br>
+            &nbsp;&nbsp;body { background-color: powderblue; }<br>
+            &nbsp;&nbsp;h1 { color: blue; }<br>
+            &lt;/style&gt;
+        </div>
+    </section>
+
+    <section id="links">
+        <h2>HTML Links</h2>
+        <p>Links são definidos com a tag <code>&lt;a&gt;</code>. O destino é indicado no atributo <code>href</code>.</p>
+        <div class="example-box">
+            &lt;a href="https://www.w3schools.com" target="_blank"&gt;Visite o W3Schools&lt;/a&gt;
+        </div>
+        <p><em>Dica: O atributo <code>target="_blank"</code> abre o link numa nova aba.</em></p>
+    </section>
+
+    <section id="imagens">
+        <h2>Imagens HTML</h2>
+        <p>Imagens usam a tag <code>&lt;img&gt;</code>. Ela é "vazia" (não tem tag de fecho) e requer os atributos <code>src</code> (caminho) e <code>alt</code> (texto alternativo).</p>
+                <div class="example-box">
+            &lt;img src="foto.jpg" alt="Descrição da imagem" width="300" height="200"&gt;
+        </div>
+    </section>
+
+    <section id="favicon">
+        <h2>HTML Favicon</h2>
+        <p>Um favicon é uma pequena imagem exibida na aba do navegador, ao lado do título da página.</p>
+        <div class="example-box">
+            &lt;link rel="icon" type="image/x-icon" href="/favicon.ico"&gt;
+        </div>
+    </section>
+
+    <section id="titulo">
+        <h2>Título da Página HTML</h2>
+        <p>A tag <code>&lt;title&gt;</code> define o nome da página que aparece na barra de título do navegador e nos resultados de pesquisa.</p>
+        <div class="exercise">
+            <strong>Exercício:</strong> Adicione <code>&lt;title&gt;Meu Primeiro Site&lt;/title&gt;</code> dentro da seção <code>&lt;head&gt;</code> do seu código.
+        </div>
+    </section>
+
+    <section id="tabelas">
+        <h2>Tabelas HTML</h2>
+        <p>As tabelas permitem organizar dados em linhas e colunas.</p>
+        <ul>
+            <li><code>&lt;table&gt;</code>: Define a tabela.</li>
+            <li><code>&lt;tr&gt;</code>: Define uma linha (table row).</li>
+            <li><code>&lt;th&gt;</code>: Define um cabeçalho (table header).</li>
+            <li><code>&lt;td&gt;</code>: Define uma célula (table data).</li>
+        </ul>
+        <table>
+            <tr><th>Nome</th><th>Idade</th></tr>
+            <tr><td>Ana</td><td>25</td></tr>
+        </table>
+    </section>
+
+    <section id="listas">
+        <h2>Listas HTML</h2>
+        <p>Existem dois tipos principais de listas:</p>
+        <ol>
+            <li><strong>Não ordenadas (ul):</strong> Usa marcadores (bolinhas).</li>
+            <li><strong>Ordenadas (ol):</strong> Usa números ou letras.</li>
+        </ol>
+        <div class="example-box">
+            &lt;ul&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;Café&lt;/li&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;Chá&lt;/li&gt;<br>
+            &lt;/ul&gt;
+        </div>
+    </section>
+
+    <section id="bloco-inline">
+        <h2>Bloco HTML & Inline</h2>
+        <p>Cada elemento tem um valor de exibição padrão:</p>
+        <ul>
+            <li><strong>Block:</strong> Começa sempre numa nova linha e ocupa toda a largura (ex: <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>).</li>
+            <li><strong>Inline:</strong> Não começa numa nova linha e ocupa apenas a largura necessária (ex: <code>&lt;span&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;img&gt;</code>).</li>
+        </ul>
+        <div class="box-demo">Eu sou um elemento de Bloco</div>
+        <span class="inline-demo">Eu sou Inline</span> <span class="inline-demo">Eu também</span>
+    </section>
+
+    <section id="div">
+        <h2>HTML Div</h2>
+        <p>A tag <code>&lt;div&gt;</code> é um contentor genérico usado para agrupar outros elementos HTML e aplicar estilos com CSS.</p>
+        <div class="exercise">
+            <strong>Desafio:</strong> Crie uma <code>&lt;div&gt;</code> com uma cor de fundo cinza, e dentro dela coloque uma lista ordenada de 3 frutas.
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
