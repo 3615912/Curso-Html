@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial Interativo de HTML</title>
+    <style>
+        :root {
+            --primary-color: #04AA6D;
+            --bg-color: #f1f1f1;
+            --text-color: #333;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--text-color); margin: 0; display: flex; }
+        
+        /* Sidebar Estilo W3Schools */
+        .sidebar { width: 250px; background: var(--bg-color); height: 100vh; position: fixed; overflow-y: auto; border-right: 1px solid #ddd; }
+        .sidebar h2 { padding: 20px; font-size: 20px; margin: 0; }
+        .sidebar a { display: block; padding: 10px 20px; text-decoration: none; color: black; font-size: 15px; }
+        .sidebar a:hover { background-color: #ccc; }
+        .active { background-color: var(--primary-color) !important; color: white !important; }
+
+        /* Conteúdo Principal */
+        .main { margin-left: 260px; padding: 40px; max-width: 800px; }
+        section { margin-bottom: 60px; border-bottom: 1px solid #eee; padding-bottom: 40px; }
+        
+        .example-box { background-color: #282c34; color: #abb2bf; padding: 15px; border-radius: 5px; font-family: 'Courier New', Courier, monospace; margin: 15px 0; position: relative; }
+        .exercise { background-color: #e7f3fe; border-left: 6px solid #2196F3; padding: 15px; margin: 20px 0; }
+        
+        h1, h2 { color: #222; }
+        code { background: #eee; padding: 2px 5px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>HTML Tutorial</h2>
+    <a href="#home" class="active">HTML HOME</a>
+    <a href="#intro">Introdução ao HTML</a>
+    <a href="#editores">Editores HTML</a>
+    <a href="#basic">HTML Basic</a>
+    <a href="#elementos">Elementos HTML</a>
+    <a href="#atributos">Atributos HTML</a>
+    <a href="#titulos">Títulos HTML</a>
+    <a href="#paragrafos">Parágrafos HTML</a>
+    <a href="#estilos">Estilos HTML</a>
+    <a href="#formatacao">Formatação HTML</a>
+</div>
+
+<div class="main">
+    <section id="home">
+        <h1>HTML HOME</h1>
+        <p>Bem-vindo ao tutorial de HTML. HTML é a linguagem de marcação padrão para criar páginas Web.</p>
+        <p>Nesta apresentação, vamos cobrir desde os fundamentos até a estilização básica.</p>
+    </section>
+
+    <section id="intro">
+        <h2>Introdução ao HTML</h2>
+        <p>HTML significa <b>HyperText Markup Language</b>. Ele descreve a estrutura de uma página web usando marcações (tags).</p>
+                <div class="example-box">
+            &lt;!DOCTYPE html&gt;<br>
+            &lt;html&gt;<br>
+            &lt;body&gt;<br>
+            &nbsp;&nbsp;&lt;h1&gt;Minha Primeira Página&lt;/h1&gt;<br>
+            &lt;/body&gt;<br>
+            &lt;/html&gt;
+        </div>
+    </section>
+
+    <section id="editores">
+        <h2>Editores HTML</h2>
+        <p>Para aprender HTML, recomendamos editores de texto simples como o <b>Notepad</b> (PC) ou <b>TextEdit</b> (Mac), ou editores profissionais como o <b>VS Code</b>.</p>
+        <div class="exercise">
+            <strong>Exercício:</strong> Abra o seu bloco de notas, cole o código da seção anterior e salve como "index.html".
+        </div>
+    </section>
+
+    <section id="basic">
+        <h2>HTML Basic</h2>
+        <p>Todos os documentos HTML devem começar com a declaração <code>&lt;!DOCTYPE html&gt;</code>.</p>
+        <p>Os itens principais são: Títulos, Parágrafos, Links e Imagens.</p>
+        <div class="example-box">
+            &lt;a href="https://google.com"&gt;Isto é um link&lt;/a&gt;<br>
+            &lt;img src="img.jpg" alt="Descrição"&gt;
+        </div>
+    </section>
+
+    <section id="elementos">
+        <h2>Elementos HTML</h2>
+        <p>Um elemento HTML é definido por uma tag de início, algum conteúdo e uma tag de fim:</p>
+        <p><code>&lt;tagname&gt; Conteúdo vai aqui... &lt;/tagname&gt;</code></p>
+        <ul>
+            <li><code>&lt;br&gt;</code> é um elemento vazio (não tem tag de fecho).</li>
+        </ul>
+    </section>
+
+    <section id="atributos">
+        <h2>Atributos HTML</h2>
+        <p>Atributos fornecem informações adicionais sobre os elementos.</p>
+        <ul>
+            <li>O atributo <code>href</code> de <code>&lt;a&gt;</code> especifica a URL da página.</li>
+            <li>O atributo <code>src</code> de <code>&lt;img&gt;</code> especifica o caminho da imagem.</li>
+            <li>O atributo <code>lang</code> na tag <code>&lt;html&gt;</code> define o idioma.</li>
+        </ul>
+    </section>
+
+    <section id="titulos">
+        <h2>Títulos (Headings)</h2>
+        <p>HTML define títulos de <code>&lt;h1&gt;</code> a <code>&lt;h6&gt;</code>.</p>
+        <h1>Título 1 (Mais importante)</h1>
+        <h2>Título 2</h2>
+        <h3>Título 3</h3>
+        <div class="exercise">
+            <strong>Prática:</strong> Use o <code>&lt;h1&gt;</code> apenas para o título principal da sua página.
+        </div>
+    </section>
+
+    <section id="paragrafos">
+        <h2>Parágrafos</h2>
+        <p>O elemento <code>&lt;p&gt;</code> define um parágrafo.</p>
+        <div class="example-box">
+            &lt;p&gt;Isto é um parágrafo.&lt;/p&gt;<br>
+            &lt;p&gt;Isto é outro parágrafo.&lt;/p&gt;
+        </div>
+    </section>
+
+    <section id="estilos">
+        <h2>Estilos HTML (CSS Inline)</h2>
+        <p>O atributo <code>style</code> é usado para adicionar estilos a um elemento, como cor, fonte, tamanho, etc.</p>
+        <div class="example-box">
+            &lt;p style="color:red;"&gt;Eu sou vermelho&lt;/p&gt;<br>
+            &lt;p style="font-size:30px;"&gt;Eu sou grande&lt;/p&gt;
+        </div>
+    </section>
+
+    <section id="formatacao">
+        <h2>Formatação HTML</h2>
+        <p>HTML contém elementos especiais para definir texto com um significado especial:</p>
+        <ul>
+            <li><code>&lt;b&gt;</code> - Texto em negrito</li>
+            <li><code>&lt;i&gt;</code> - Texto em itálico</li>
+            <li><code>&lt;strong&gt;</code> - Texto importante</li>
+            <li><code>&lt;mark&gt;</code> - Texto marcado/destacado</li>
+        </ul>
+        <div class="exercise">
+            <strong>Desafio Final:</strong> Crie uma página sobre o seu hobby favorito usando: 1 título, 2 parágrafos (um com cor diferente) e uma palavra em negrito.
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
